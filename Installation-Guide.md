@@ -21,7 +21,7 @@ Se requiere tener una copia legal de [Garry's Mod](https://store.steampowered.co
 
 3. Open the \garrysmod folder.
 4. Make a backup copy of the folders \addons \backgrounds \gamemodes \lua and \resource
-5. Download the latest release.
+5. Download the latest [release](https://github.com/RHazaelJimAr/Gmod-Fun-Physics/releases).
 6. Extract the file inside the \garrysmod folder.
 
 ### ES
@@ -37,5 +37,5 @@ Se requiere tener una copia legal de [Garry's Mod](https://store.steampowered.co
 
 3. Abrir la carpeta \garrysmod
 4. Hacer una copia de respaldo de las carpetas \addons \backgrounds \gamemodes \lua y \resource
-5. Descargar la versión más reciente del mod.
+5. Descargar la [versión](https://github.com/RHazaelJimAr/Gmod-Fun-Physics/releases) más reciente del mod.
 6. Extraer el archivo dentro de la carpeta \garrysmod
