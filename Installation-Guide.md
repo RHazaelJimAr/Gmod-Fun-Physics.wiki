@@ -4,8 +4,10 @@ A legally owned copy of [Garry's Mod](https://store.steampowered.com/app/4000/Ga
 Se requiere tener una copia legal de [Garry's Mod](https://store.steampowered.com/app/4000/Garrys_Mod/).
 
 ## Video (EN)
+[![IMAGE_ALT](https://img.youtube.com/vi/6M_k-39TOlA/0.jpg)](https://www.youtube.com/watch?v=6M_k-39TOlA)
 
 ## Video (ES)
+[![IMAGE_ALT](https://img.youtube.com/vi/kfOcpW-7ggI/0.jpg)](https://www.youtube.com/watch?v=kfOcpW-7ggI)
 
 ## Step by Step Guide / Guía Paso a Paso
 ### EN
