@@ -3,10 +3,6 @@ A legal copy of [Garry's Mod](https://store.steampowered.com/app/4000/Garrys_Mod
 
 Se debe tener una copia legal de [Garry's Mod](https://store.steampowered.com/app/4000/Garrys_Mod/) y el mod debe estar ya instalado (referirse a la [guía de instalación](https://github.com/RHazaelJimAr/Gmod-Fun-Physics/wiki/Installation-Guide)).
 
-## Video (EN)
-
-## Video (ES)
-
 ## Step by Step Guide / Guía Paso a Paso
 ### EN
 1. Run Garry's Mod.
